@@ -1,0 +1,20 @@
+This document contains a set of guidelines on the proper use of the available e-learning tools.
+
+
+## Slack
+
+The Slack workspace is named `isel-leic-ls-2526-2`
+
+Slack Invitation URL is 
+
+In the username, please use your first name followed by your group, in parentheses (e.g. "Filipe (leic41d-g00)")
+
+This Slack workspace will only be monitored by the teaching staff during the scheduled lecture hours and eventual additional _office-hours_ (i.e. extra time slots booked outside the regular scheduled lecture hours).
+
+The available channels are:
+
+* A `#general` channel used by the teaching staff to broadcast information applicable to all class sections ("turmas").
+
+* A channel specific to each class section ("turma"), for more scoped announcements and discussions.
+
+* A per-group private channel, used for group-related conversations, mainly during the scheduled lecture hours. 
