@@ -129,7 +129,7 @@ For all operations that require authentication, a user token must be sent in the
 Authorization header using a **Bearer Token**.
 
 This token is generated at user creation and consists of a UUID string  
-(use `java.util.UUID` for ID generation).
+(use `kotlin.uuid.Uuid` for ID generation).
 
 Students should decide which functionalities require authentication and authorization.
 
