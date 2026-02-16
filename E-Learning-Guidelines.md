@@ -3,7 +3,7 @@ This document contains a set of guidelines on the proper use of the available e-
 
 ## Slack
 
-The Slack workspace is named `isel-leic-ls-2526-2`
+The Slack workspace is named `isel-leic-ls-2526-2` <img width="90" height="70" alt="image" src="https://github.com/user-attachments/assets/a6a7e466-8f5a-4a56-85ff-d9b0a1c0cd61" />
 
 Slack Invitation URL is 
 
