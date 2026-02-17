@@ -18,7 +18,7 @@ Its development is divided into 4 phases, with incremental requirements publishe
 * A _house_ is characterized by:
   * a unique number (identifier)
   * a title (short name)
-  * a location (city or area)
+  * a location (city or zone)
   * a area in square meters
   * a price per night in euros
   * a description
@@ -98,8 +98,8 @@ The API should provide the following functionalities:
 
 Predict the rental price of a house based on its characteristics, given:
 
-* `sizeSqFt` – size of the house in square feet  
-* `location` – location (city or area)  
+* `areaSqMt` – area of the house in square meters  
+* `location` – location (city or zone)  
 * `nights` – number of nights  
 
 Returns:
