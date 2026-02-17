@@ -19,8 +19,8 @@ Its development is divided into 4 phases, with incremental requirements publishe
   * a unique number (identifier)
   * a title (short name)
   * a location (city or area)
-  * a size in square feet
-  * a price per night
+  * a area in square meters
+  * a price per night in euros
   * a description
 
 * A _booking_ is characterized by:
@@ -61,7 +61,7 @@ The API should provide the following functionalities:
 * Create a new house, given the following parameters:
   * `title` – house title  
   * `location` – house location  
-  * `sizeSqFt` – size in square feet  
+  * `areaSqMt` – area in square meters  
   * `pricePerNight` – price per night  
   * `description` – short description  
 
