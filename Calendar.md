@@ -20,8 +20,8 @@ Weeks are considered to start on Monday and to end on Saturdays.
 | 5 | 23/3 .. 28/3 | ![P1](https://img.shields.io/badge/Phase-1-blue) |                            | Delivery 1  |
 | 6 | 30/3 .. 4/4  | ![P2](https://img.shields.io/badge/Phase-2-green) | *SPA* ; *DOM*              |             |
 |   | 6/4 .. 11/4  |        |                             | No classes  |
-| 7 | 13/4 .. 18/4 | ![P2](https://img.shields.io/badge/Phase-2-green) |                             |  |
-| 8 | 20/4 .. 25/4 | ![P2](https://img.shields.io/badge/Phase-2-green) |                            | Delivery 2 ; Remote |
+| 7 | 13/4 .. 18/4 | ![P2](https://img.shields.io/badge/Phase-2-green) |                             | Remote |
+| 8 | 20/4 .. 25/4 | ![P2](https://img.shields.io/badge/Phase-2-green) |                            | Delivery 2 |
 | 9 | 27/4 .. 2/5  | ![D2](https://img.shields.io/badge/Demo-2-green?style=flat-square) |              | Demonstrations |
 | 10 | 4/5 .. 9/5  | ![P3](https://img.shields.io/badge/Phase-3-orange) |    Forms ; Events           | Evaluations     |
 | 11 | 11/5 .. 16/5 | ![P3](https://img.shields.io/badge/Phase-3-orange) |                             | Remote   |
