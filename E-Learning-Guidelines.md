@@ -5,7 +5,7 @@ This document contains a set of guidelines on the proper use of the available e-
 
 The Slack workspace is named `isel-leic-ls-2526-2` <img width="90" height="70" alt="image" src="https://github.com/user-attachments/assets/a6a7e466-8f5a-4a56-85ff-d9b0a1c0cd61" />
 
-Slack Invitation URL is 
+Slack Invitation URL is https://join.slack.com/t/isel-leic-ls-2526-2/shared_invite/zt-3qey2bmvq-sFnxvO0aW~okx8UedUjtOA
 
 In the username, please use your first name followed by your group, in parentheses (e.g. "Filipe (leic41d-g00)")
 
