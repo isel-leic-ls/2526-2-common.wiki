@@ -4,7 +4,7 @@ Edit an entry with the GitHub identifiers for your group, separated by commas.
 * g01 - 
 * g02 - 
 * g03 - 
-* g04 - 
+* g04 - DropCatHub, KanekoTrashBin, Ribas
 * g05 - 
 * g06 - 
 * g07 - 
