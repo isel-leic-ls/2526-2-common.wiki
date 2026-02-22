@@ -5,7 +5,7 @@ Edit an entry with the GitHub identifiers for your group, separated by commas.
 * g02 - 
 * g03 - 
 * g04 - 
-* g05 - 
+* g05 - LopesFTC, Franciscoevor
 * g06 - compileERezaCheng, dfvjudoca, Francisco53095
 * g07 - Restani1781, napemarques
 * g08 - 1xSh4dowx1, Inesgil52848, IsadoraMendes377
