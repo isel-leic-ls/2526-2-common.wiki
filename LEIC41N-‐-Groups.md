@@ -3,7 +3,7 @@ Edit an entry with the GitHub identifiers for your group, separated by commas.
 * g00 - user1, user2, user3
 * g01 - micaela-fm, tiago-nevoa, GoncaloSilva7x
 * g02 - oicnanev, W1psh3r, aderitoalvesisel
-* g03 - 
+* g03 - RitaSantinho, gbf96, bertobarata
 * g04 - 
 * g05 - 
 * g06 - 
