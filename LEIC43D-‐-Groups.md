@@ -12,7 +12,7 @@ Edit an entry with the GitHub identifiers for your group, separated by commas.
 * g09 - MoisesPortugal, GoncaloCipriano
 * g10 - MargaritaSysoevaa, PilarGoncalves
 * g11 - 
-* g12 - AlvaroReis06, Sanjeel-Rijal
+* g12 - AlvaroReis06, Sanjeel-Rijal, Olhalvo
 * g13 - 
 * g14 - 
 * g15 - 
