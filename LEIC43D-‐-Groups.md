@@ -4,7 +4,7 @@ Edit an entry with the GitHub identifiers for your group, separated by commas.
 * g01 - simao1904, glhrm25, gps0905
 * g02 - VictorGorincioi, yorky47, DavidCPeres
 * g03 - biascccarvalho, InesRod06
-* g04 - 
+* g04 - A49504-JorgeSilva, MF2005ISEL
 * g05 - LopesFTC, Franciscoevor
 * g06 - compileERezaCheng, dfvjudoca, Francisco53095
 * g07 - Restani1781, napemarques
