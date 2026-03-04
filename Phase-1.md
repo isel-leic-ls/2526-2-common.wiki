@@ -32,7 +32,7 @@ countries).
   The type of a location must be one of the following:
 
   * `COUNTRY`
-  *  `REGION`
+  * `REGION`
   * `DISTRICT`
   * `MUNICIPALITY`
   * `LOCALITY`
@@ -49,7 +49,7 @@ countries).
 * A _house_ is characterized by:
   * a unique number (identifier)
   * a title (short name)
-  * a location (city or zone)
+  * a location (identifier)
   * a area in square meters
   * a price per night in euros
   * a description
@@ -113,7 +113,7 @@ The API should provide the following functionalities:
 
 * Create a new house, given the following parameters:
   * `title` – house title  
-  * `location` – house location  
+  * `location` – location identifier  
   * `areaSqMt` – area in square meters  
   * `pricePerNight` – price per night  
   * `description` – short description  
