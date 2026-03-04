@@ -15,6 +15,37 @@ Its development is divided into 4 phases, with incremental requirements publishe
   * a name
   * a unique email
 
+
+
+* A _location_ represents a geographical entity and is characterized by:
+
+  * a unique number (identifier)
+  * a name
+  * a type
+  * an optional parent location
+
+  Locations are organized hierarchically using a parent-child
+relationship.\
+Each location may have a parent location, except root locations (e.g.,
+countries).
+
+  The type of a location must be one of the following:
+
+  * `COUNTRY`
+  *  `REGION`
+  * `DISTRICT`
+  * `MUNICIPALITY`
+  * `LOCALITY`
+
+  Example hierarchy:
+
+    Portugal (COUNTRY)\
+    └── Lisboa (DISTRICT)\
+      └── Oeiras (MUNICIPALITY)\
+        └── Paço de Arcos (LOCALITY)
+
+  A location may contain other locations, forming a tree structure.
+
 * A _house_ is characterized by:
   * a unique number (identifier)
   * a title (short name)
@@ -56,6 +87,28 @@ The API should provide the following functionalities:
 
 ---
 
+### Location Management
+
+-   Create a new location, given:
+
+    -   `name`
+    -   `type`
+    -   `parentId` (optional)
+
+    Returns:
+
+    -   the location identifier
+
+-   Get the details of a location.
+
+-   Get the list of child locations of a given location.
+
+-   Get the full hierarchical path of a location\
+    (e.g., Portugal → Lisboa → Oeiras → Paço de Arcos).
+
+
+---
+
 ### House Management
 
 * Create a new house, given the following parameters:
@@ -92,25 +145,6 @@ The API should provide the following functionalities:
 
 ---
 
-### Price Prediction (New Operation)
-
-#### Predict rental price for a house
-
-Predict the rental price of a house based on its characteristics, given:
-
-* `areaSqMt` – area of the house in square meters  
-* `location` – location (city or zone)  
-* `nights` – number of nights  
-
-Returns:
-
-* `predictedPricePerNight` – estimated nightly price  
-* `predictedTotalPrice` – estimated total price  
-
-This operation does **not** create a booking and does **not** require an existing house in the system.
-
----
-
 ### Paging
 
 All Web API `GET` operations that return a sequence should support paging, defined by:
@@ -132,6 +166,29 @@ This token is generated at user creation and consists of a UUID string
 (use `kotlin.uuid.Uuid` for ID generation).
 
 Students should decide which functionalities require authentication and authorization.
+
+---
+
+### Price Prediction (Optional)
+
+#### Predict rental price for a house
+
+Predict the rental price of a house based on its characteristics, given:
+
+* `areaSqMt` – area of the house in square meters  
+* `location` – location (city or zone)  
+* `nights` – number of nights  
+
+Returns:
+
+* `predictedPricePerNight` – estimated nightly price  
+* `predictedTotalPrice` – estimated total price  
+
+This operation does **not** create a booking and does **not** require an existing house in the system.
+
+**Note:**  
+Students may implement the price prediction considering only a single location, using the approach developed in the previous phase (e.g., linear regression to estimate the price of a house given its area in square meters).  
+Alternative approaches may be used, provided they are previously discussed with the teacher.
 
 ---
 
