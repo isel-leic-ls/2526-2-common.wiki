@@ -198,8 +198,17 @@ The backend must be developed with **Kotlin**.
 
 * HTTP handling must use the **HTTP4K** library  
 * Body serialization/deserialization must use **kotlinx.serialization**  
-* Application data must be stored in a **Postgres database**  
+* Application data must be stored in a **Postgres database** (Important) 
 * Tests run using **in-memory data**, not the database  
+
+**NOTE:** You can see a functional usage example [here](https://github.com/isel-leic-ls/2425-2-common/blob/main/src/main/kotlin/pt/isel/ls/http/HTTPServer.kt).
+
+The following non-functional requirements will be highly valued.
+* Readability.
+* Testability, including on machines not belonging to the development team.
+
+**NOTE**: Tests are mandatory
+
 
 The following non-functional requirements will be highly valued:
 
