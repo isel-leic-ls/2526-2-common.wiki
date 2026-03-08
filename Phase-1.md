@@ -211,24 +211,6 @@ The following non-functional requirements will be highly valued:
 
 ---
 
-## Guidelines About Design and Implementation
-
-At the **beginning** of the development, the server application should store the data in memory and the solution should start with 4 files:
-
-* `housesServer.kt` – entry point to the server application  
-* `housesWebApi.kt` – implementation of the HTTP routes  
-* `housesServices.kt` – implementation of business logic  
-* `housesDataMem.kt` – in-memory data access  
-
-Dependencies:
-
-housesServer.kt -> housesWebApi.kt -> housesServices.kt -> housesDataMem.kt
-
-During development, additional files should be created to keep the code modular and readable.  
-Large monolithic files are highly discouraged.
-
----
-
 ## Guidelines for Design and Implementation
 
 At the **initial stage of development**, the server application should maintain its data **in memory**. This approach allows the development process to focus primarily on the **architectural structure, modularization, and implementation of application logic**, before introducing persistent storage mechanisms.
