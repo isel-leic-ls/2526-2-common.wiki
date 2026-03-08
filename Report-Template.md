@@ -1,5 +1,3 @@
-# Phase 1 
-
 ## Introduction
 
 This document contains the relevant design and implementation aspects of LS project's first phase.
@@ -32,7 +30,7 @@ We highlight the following aspects of this model:
 
 ### Open-API Specification ###
 
-(_include a link to the YAML file containing the Open-API Specification_)
+(_include a link to the YAML or JSON file containing the Open-API Specification_)
 
 In our Open-API specification, we highlight the following aspects:
 
