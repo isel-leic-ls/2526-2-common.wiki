@@ -225,7 +225,7 @@ The solution should be organized into the following, each with clearly defined r
 
 Dependencies:
 
-server -> webapi -> services -> data
+![Dependencies](docs/Deps.svg)
 
 **NOTE:** The `domain` package contains the **core domain entities** that are used by the `webapi`, `services`, and `data`.
 
