@@ -253,7 +253,7 @@ server -> webapi -> services -> data
 
 The Phase 1 delivery must include:
 
-* A **technical report** in the `docs` folder, using the provided template  
+* A **technical report** in the `docs` folder, using the provided [template](Report-Template)  
 * An **HTTP API documentation** for frontend usage  
   * Must not expose internal implementation details  
   * Students are encouraged to follow the **OpenAPI specification**
