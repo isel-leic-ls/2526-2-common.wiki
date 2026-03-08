@@ -1,4 +1,3 @@
-# Draft
 # Phase 1
 
 ## Goals
@@ -227,6 +226,26 @@ housesServer.kt -> housesWebApi.kt -> housesServices.kt -> housesDataMem.kt
 
 During development, additional files should be created to keep the code modular and readable.  
 Large monolithic files are highly discouraged.
+
+---
+
+## Guidelines for Design and Implementation
+
+At the **initial stage of development**, the server application should maintain its data **in memory**. This approach allows the development process to focus primarily on the **architectural structure, modularization, and implementation of application logic**, before introducing persistent storage mechanisms.
+
+The solution should be organized into the following, each with clearly defined responsibilities:
+
+- `houses.server` – contains the **entry point of the server application**, responsible for initializing and configuring the system.
+- `houses.webapi` – responsible for the **implementation of the HTTP API**, including the definition of routes and the handling of HTTP requests and responses.
+- `houses.services` – implements the **application's logic**, coordinating operations between the API layer and the data access layer.
+- `houses.data` – provides the **data access implementation**, responsible for storing and retrieving application data during execution.
+- `houses.domain` – defines the **domain model**, including the domain data structures.
+
+Dependencies:
+
+server -> webapi -> services -> data
+
+**NOTE:** The `domain` package contains the **core domain entities** that are used by the `webapi`, `services`, and `data`.
 
 ---
 
