@@ -207,7 +207,7 @@ The following non-functional requirements will be highly valued:
 * Readability  
 * Testability, including on machines not belonging to the development team  
 
-**NOTE:** Tests and data stored in database are mandatory.
+**NOTE:** Tests and data stored in database are mandatory in Phase 1.
 
 ---
 
