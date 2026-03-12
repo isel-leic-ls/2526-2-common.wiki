@@ -136,7 +136,7 @@ The API should provide the following functionalities:
 
 * Get a list with the bookings, given the following parameters:
   * `hid` – house identifier  
-  * `date` – date (returns all bookings that include this date)
+  * `date interval` – date interval (returns all bookings that are included in date interval)
 
 * Get a list with the available houses for a given period:
   * `startDate`  
