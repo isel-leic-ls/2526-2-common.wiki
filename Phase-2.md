@@ -1,0 +1,87 @@
+# Draft 
+
+## Introduction ##
+
+This document describes the requirements for the second phase of the Software Laboratory project.
+
+## Requirements ##
+
+
+### Additional Operations ###
+ 
+* Delete a booking
+* Update a booking
+  * `date interval` - rental date
+  
+### Single Page Application
+
+The main requirement for the second phase is the delivery of a [Single Page Application (SPA)](https://developer.mozilla.org/en-US/docs/Glossary/SPA) to provide a Web User Interface to the `GET` operations developed in the first phase.
+
+In this repository there are two examples of simple Single Page Applications:
+1. [A simple one](https://github.com/isel-leic-ls/2425-2-common/tree/main/static-content/spasimple)
+2. [One more complete using a router](https://github.com/isel-leic-ls/2425-2-common/tree/main/static-content/sparouter)
+
+To see these two examples working, you must launch the HTTPServer application on `file pt.isel.ls.http.HttpServer.kt` and go to the following URI on your web browser: `http://localhost:9000/`
+
+Note that the routes in `file pt.isel.ls.http.HttpServer.kt` have been updated.
+
+Create HTML views that contain links to ensure the navigability defined in the following graph, changes to the graph should be discuss with the teacher:
+
+![Link graph](docs/Phase2.png)
+All views must have a link to Home
+
+(Click [here](docs/Phase2.png) for a bigger picture)
+
+To simplify the creation of HTML views, students should implement a small **Domain-Specific Language (DSL)** in JavaScript for building HTML elements.
+
+Instead of repeatedly using low-level DOM APIs such as `document.createElement`, the DSL should provide a more declarative and composable way to construct the UI.
+
+For example, rather than:
+
+```javascript
+const div = document.createElement("div")
+div.appendChild(document.createTextNode("Hello"))
+```
+
+Students could define helper functions such as:
+
+```javascript
+div("Hello")
+```
+
+or more structured compositions:
+
+```javascript
+div(
+  h1("Title"),
+  p("Some text")
+)
+```
+
+The goal is to improve readability, reduce boilerplate, and make view construction more expressive.
+
+
+### (Optional) In-Memory Cache
+
+As an optional enhancement, the system may include an **in-memory cache** to improve performance when retrieving house details.
+
+- The cache should store the results of the **last _N_ requests** to house detail.
+- When a request is made:
+  - If the requested house details are in the cache, the cached result should be returned.
+  - Otherwise, the system should retrieve the data normally and store it in the cache.
+- The value of _N_ should be configurable.
+
+ **Note:** The proposed caching solution must be discussed with the teacher before implementation.
+
+## Report ##
+
+The technical report created for phase 1 should be updated and/or extended with the relevant technical information.
+The sections developed for phase 1 can be improved or changed.
+There should **not** be a separate report for phase 2.
+The goal is to have a single report, updated through all the project phases.
+
+There isn't any template for phase 2.
+
+## Delivery date ##
+
+The phase 2 must be delivered until 25 of April, through the creation of the 0.2.0 tag on the group´s GitHub repository.
