@@ -61,7 +61,7 @@ div(
 The goal is to improve readability, reduce boilerplate, and make view construction more expressive.
 
 
-## (Optional) In-Memory Cache
+## In-Memory Cache (Optional)
 
 As an optional enhancement, the system may include an in-memory cache to improve performance when retrieving house details.
 
