@@ -175,7 +175,7 @@ Students should decide which functionalities require authentication and authoriz
 Predict the rental price of a house based on its characteristics, given:
 
 * `areaSqMt` – area of the house in square meters  
-* `location` – location (city or zone)  
+* `location` – location 
 * `nights` – number of nights  
 
 Returns:
