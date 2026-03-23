@@ -11,7 +11,7 @@ This document describes the requirements for the second phase of the Software La
  
 * Delete a booking
 * Update a booking
-  * `date interval` - booking interval
+  * `date interval` - date interval
   
 ### Single Page Application
 
@@ -61,17 +61,18 @@ div(
 The goal is to improve readability, reduce boilerplate, and make view construction more expressive.
 
 
-### (Optional) In-Memory Cache
+# (Optional) In-Memory Cache
 
-As an optional enhancement, the system may include an **in-memory cache** to improve performance when retrieving house details.
+As an optional enhancement, the system may include an in-memory cache to improve performance when retrieving house details.
 
-- The cache should store the results of the **last _N_ requests** to house detail.
-- When a request is made:
-  - If the requested house details are in the cache, the cached result should be returned.
-  - Otherwise, the system should retrieve the data normally and store it in the cache.
-- The value of _N_ should be configurable.
+The cache should store the results of the last N accesses to house details.
 
- **Note:** The proposed caching solution must be discussed with the teacher before implementation.
+- If the information is already in the cache, it should be returned directly from the cache.  
+- Otherwise, the system should retrieve the information normally and store it in the cache.
+
+The value of N should be configurable.
+
+**Note:** The proposed caching solution must be discussed with the teacher before implementation.
 
 ## Report ##
 
