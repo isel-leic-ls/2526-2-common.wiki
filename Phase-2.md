@@ -11,7 +11,7 @@ This document describes the requirements for the second phase of the Software La
  
 * Delete a booking
 * Update a booking
-  * `date interval` - date interval
+  * `date interval` - booking date interval
   
 ### Single Page Application
 
