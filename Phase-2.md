@@ -24,6 +24,8 @@ The cache should store the results of the last N accesses to house details.
 
 The value of N should be configurable.
 
+**Note:** The proposed caching solution must be discussed with the teacher before implementation.
+
 ### Single Page Application
 
 The main requirement for the second phase is the delivery of a [Single Page Application (SPA)](https://developer.mozilla.org/en-US/docs/Glossary/SPA) to provide a Web User Interface to the `GET` operations developed in the first phase.
@@ -72,8 +74,6 @@ div(
 
 The goal is to improve readability, reduce boilerplate, and make view construction more expressive.
 
-
-**Note:** The proposed caching solution must be discussed with the teacher before implementation.
 
 ## Report ##
 
