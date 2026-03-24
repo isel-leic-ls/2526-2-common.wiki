@@ -12,7 +12,18 @@ This document describes the requirements for the second phase of the Software La
 * Delete a booking
 * Update a booking
   * `date interval` - booking date interval
-  
+
+### In-Memory Cache in server (Optional)
+
+As an optional enhancement, the system may include an in-memory cache to improve performance when retrieving house details.
+
+The cache should store the results of the last N accesses to house details.
+
+- If the information is already in the cache, it should be returned directly from the cache.
+- Otherwise, the system should retrieve the information normally and store it in the cache.
+
+The value of N should be configurable.
+
 ### Single Page Application
 
 The main requirement for the second phase is the delivery of a [Single Page Application (SPA)](https://developer.mozilla.org/en-US/docs/Glossary/SPA) to provide a Web User Interface to the `GET` operations developed in the first phase.
@@ -27,10 +38,11 @@ Note that the routes in `file pt.isel.ls.http.HttpServer.kt` have been updated.
 
 Create HTML views that contain links to ensure the navigability defined in the following graph, changes to the graph should be discuss with the teacher:
 
-![Link graph](docs/Phase2.png)
+![Navigation](docs/Navi.svg)
+
 **Note:** All views must have a link to Home
 
-(Click [here](docs/Phase2.png) for a bigger picture)
+(Click [here](docs/Navi.svg) for a bigger picture)
 
 To simplify the creation of HTML views, students should implement a small **Domain-Specific Language (DSL)** in JavaScript for building HTML elements.
 
@@ -60,17 +72,6 @@ div(
 
 The goal is to improve readability, reduce boilerplate, and make view construction more expressive.
 
-
-### In-Memory Cache (Optional)
-
-As an optional enhancement, the system may include an in-memory cache to improve performance when retrieving house details.
-
-The cache should store the results of the last N accesses to house details.
-
-- If the information is already in the cache, it should be returned directly from the cache.  
-- Otherwise, the system should retrieve the information normally and store it in the cache.
-
-The value of N should be configurable.
 
 **Note:** The proposed caching solution must be discussed with the teacher before implementation.
 
