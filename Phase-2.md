@@ -9,6 +9,7 @@ This document describes the requirements for the second phase of the Software La
 
 ### Additional Operations ###
  
+* Get a list with the bookings of a user
 * Delete a booking
 * Update a booking
   * `date interval` - booking date interval
