@@ -11,7 +11,7 @@ Edit an entry with the GitHub identifiers for your group, separated by commas.
 * g08 - tomas7114, PedroAndrade52123
 * g09 - 
 * g10 - AlexZaiets, Whitney-Cassiala, wstela
-* g11 - 
+* g11 - lolowlowk
 * g12 - 
 * g13 - 
 * g14 - 
