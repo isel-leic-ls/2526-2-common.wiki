@@ -1,4 +1,4 @@
-# Phase 2 Draft 
+# Phase 2
 
 ## Introduction ##
 
