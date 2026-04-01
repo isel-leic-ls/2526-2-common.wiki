@@ -6,14 +6,6 @@ Edit an entry with the GitHub identifiers for your group, separated by commas.
 * g03 - RitaSantinho, gbf96, bertobarata
 * g04 - andrefcgarcia, miguel-henriques-0, tmmas2003
 * g05 - awaltermagalhaes, A41900
-* g06 - 2009miles, miguelRios
-* g07 - mouzinh0
-* g08 - 
-* g09 - 
-* g10 - 
-* g11 - 
-* g12 - 
-* g13 - 
-* g14 - 
-* g15 - 
+* g06 - 2009miles, miguelRios, mouzinh0
+
 ---
