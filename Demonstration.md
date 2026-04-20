@@ -13,7 +13,7 @@ must complete the following steps:
 6. With HTTP Rest Client or Postman, do the following actions through the API:
    1. Create two users
    2. Try to create another user with the same email of the first 
-   3. Create three locations - Portugal -> Lisboa -> Oeiras -> Paço de Arcos 
+   3. Create four locations - Portugal -> Lisboa -> Oeiras -> Paço de Arcos 
    4. List child locations of Lisboa
    4. Add three Houses to Paço de Arcos
    5. List all Houses
