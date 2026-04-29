@@ -6,13 +6,20 @@ This document describes the requirements for the third phase of the Software Lab
 
 ## Requirements ##
 
+### Additional Operations ###
+
+* Add an operation to list the available days to book an house in specific month.
+
+
 ### Single Page Application
 
 When using the web application, in no situation the (human) user will have to know and/or insert any id.
 
 **Views**
 
-* Update the Home view to have an option to search houses.
+* Update the Home view to have an option to search for houses.
+* Create a new view to show the available days to book a house in a specific month.
+* Update House details view to have an option to search for bookings by date interval.
 * Add the necessary views to create a location, a house, and a booking. Also add support for delete and update of a given booking.
 
 **Note:** [Example using HTML form](https://github.com/isel-leic-ls/2526-2-common/blob/main/static-content/sparouter/handlers.js)
