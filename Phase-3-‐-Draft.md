@@ -22,7 +22,7 @@ When using the web application, in no situation the (human) user will have to kn
 * Update House details view to have an option to search for bookings by date interval.
 * Add the necessary views to create a location, a house, and a booking. Also add support for delete and update of a given booking.
 
-**Note:** [Example using HTML form](https://github.com/isel-leic-ls/2526-2-common/blob/main/static-content/sparouter/handlers.js)
+**Note:** [Example using HTML form](https://github.com/isel-leic-ls/2425-2-common/blob/main/static-content/sparouter/handlers.js)
 
 ### Refactoring code
 
