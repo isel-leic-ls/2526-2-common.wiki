@@ -6,7 +6,7 @@ Weeks are considered to start on Monday and to end on Saturdays.
 * ![P0](https://img.shields.io/badge/Phase-0-lightgrey): publication on 2 March, delivery on 7 March (end of week 2).
 * ![P1](https://img.shields.io/badge/Phase-1-blue): publication on 9 March, delivery on 28 March (end of week 5).
 * ![P2](https://img.shields.io/badge/Phase-2-green): publication on 30 March, delivery on 25 April (end of week 8).
-* ![P3](https://img.shields.io/badge/Phase-3-orange): publication on 27 April, delivery on 23 May (end of week 12).
+* ![P3](https://img.shields.io/badge/Phase-3-orange): publication on 4 May, delivery on 23 May (end of week 12).
 * ![P4](https://img.shields.io/badge/Phase-4-purple): publication on 25 May, delivery on 6 June.
 
 ## Weekly calendar
