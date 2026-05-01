@@ -27,7 +27,7 @@ When using the web application, in no situation the (human) user will have to kn
 ### Refactoring code
 
 This phase should be also used to critically review all code baseline, and start refactoring to improve code quality. 
-Also, more tests should be produced ir order to increase the overall coverage. 
+Also, more tests should be produced in order to increase the overall coverage. 
 
 ## Report ##
 
