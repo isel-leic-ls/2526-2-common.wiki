@@ -49,3 +49,7 @@
 * 14:00-15:00 - Grupo 6 - LEIC43D
 * 15:00-16:00 - Grupo 10 - LEIC41D
 * 16:00-17:00 - Grupo 7 - LEIC43D
+
+Week 3
+
+It will be defined soon
