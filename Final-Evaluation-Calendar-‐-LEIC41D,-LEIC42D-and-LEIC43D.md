@@ -52,4 +52,4 @@
 
 ## Week 3
 
-...
+To be defined
