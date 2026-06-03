@@ -52,4 +52,4 @@
 
 ## Week 3
 
-It will be defined soon
+...
