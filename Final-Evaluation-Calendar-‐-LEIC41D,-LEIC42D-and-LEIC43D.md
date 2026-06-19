@@ -52,4 +52,24 @@
 
 ## Week 3
 
-To be defined
+### 2026/06/29
+
+* 10:00-11:00 - Grupo 11 - LEIC41D
+* 11:00-12:00 - Grupo 8 - LEIC43D
+* 12:00-13:00 - Grupo 12 - LEIC41D
+
+### 2026/06/30
+
+* 9:00-10:00 - Grupo 2  - LEIC43D
+* 10:00-11:00 - Grupo 13 - LEIC41D
+* 11:00-12:00 - Grupo 11 - LEIC43D
+* 12:00-13:00 - Grupo 14 - LEIC41D
+
+## Week 4
+
+### 2026/07/8
+
+* 9:00-10:00 - Grupo 12 - LEIC43D
+* 10:00-11:00 - Grupo 15 - LEIC41D
+* 11:00-12:00 - Grupo 9 - LEIC43D
+* 12:00-13:00 - Grupo 10 - LEIC43D
