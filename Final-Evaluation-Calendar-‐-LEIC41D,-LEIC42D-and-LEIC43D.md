@@ -38,7 +38,7 @@
 * 10:00-11:00 - Grupo 8 - LEIC42D
 * 11:00-12:00 - Grupo 5 - LEIC43D
 * 12:00-13:00 - Grupo 9 - LEIC42D
-* 13:00-14:00 - Grupo 4 - LEIC43D
+
 
 
 ### 2026/06/26
@@ -73,3 +73,4 @@
 * 9:00-10:00 - Grupo 12 - LEIC43D
 * 10:00-11:00 - Grupo 15 - LEIC41D
 * 11:00-12:00 - Grupo 9 - LEIC43D
+* 12:00-13:00 - Grupo 4 - LEIC43D
